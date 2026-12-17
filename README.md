@@ -5,28 +5,41 @@ Hello guys, this should all be set up and ready to edit now.
 ## Opening and viewing the website
 
 You have two main options here:
+
     1. Using GitHub Codespaces **(DO THIS IF YOU ARE ON A SCHOOL COMPUTER):** 
+    
         - Click the green "<> Code" button in the top right of the landing page. Choose "Codespaces." 
+        
         - You will want to install the python extension (very simple, you will probably actually be prompted by VSCode to install it).
+        
         - To view the website, run "python app.py" in the terminal in the bottom. Then, press the pop up in the bottom right to open the website.
 
     2. Using GitHub Desktop + VSCode (WILL NOT WORK ON MOST SCHOOL COMPUTERS DUE TO PULL/PUSH REQUESTS BEING BLOCKED):
+    
         - Open GitHub desktop (you will need to install it)
+        
         - Clone the repository
+        
         - Open the file in VSCode & install the python extension
+        
         - Install python
+        
         - Install requirements.txt and run the app.py file by pasting this in the terminal:
+        
             Windows:
                 py -m venv .venv
                 .\.venv\Scripts\Activate.ps1
                 python -m pip install -r requirements.txt
                 python app.py
+                
             Mac/Linux:
                 python3 -m venv .venv
                 source .venv/bin/activate
                 python -m pip install -r requirements.txt
                 python app.py
+                
         - Select .venv interpreter if prompted
+        
         - Open http://127.0.0.1:5000/ in your browser. Keep the terminal running, or else it will not work.
             
         
