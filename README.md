@@ -1,6 +1,6 @@
 Hello guys, this should all be set up and ready to edit now.
 
-# Editing the website
+# Guide to working on this
 
 ## Opening and viewing the website
 
@@ -31,6 +31,7 @@ You have two main options here:
             
         
         
+## Editing the files
 
 **Do not edit anything in .venv unless you know what you are doing!**
 
@@ -52,3 +53,4 @@ app.py is the Flask backend. If you break this, the site may not start, so this 
 
 index.html, style.css, and script.js are pretty self explanatory. HTML = template, css = style, and use JS when you need to script things on the FRONTEND (for example, moving graphics).
 
+**Committing is pretty self explanatory on Codespaces, if if you are on GH desktop, you need to push your commits to the origin.**
