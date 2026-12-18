@@ -9,6 +9,8 @@ You have two main options here:
     1. Using GitHub Codespaces **(DO THIS IF YOU ARE ON A SCHOOL COMPUTER):** 
     
         - Click the green "<> Code" button in the top right of the landing page. Choose "Codespaces." 
+
+        - Check when the Codespace was last used (if one exists). If it was last used longer ago than the last commit, you'll want to delete it and make a new one AFTER YOU CHECK THAT THERE ARE NO UNCOMMITTED CHANGES IN THE CODESPACE.
         
         - You will want to install the python extension (very simple, you will probably actually be prompted by VSCode to install it).
         
