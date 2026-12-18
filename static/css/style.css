@@ -1,1 +1,140 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0px;
+  background: #040608;
+  color: #fcb514;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 26px;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 48px;
+  background: #fcb514;
+  color: #040608;
+}
+
+.site-name {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.site-header nav a {
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+main {
+  max-width: 1120px;
+  margin: 0px auto;
+  padding: 48px 32px;
+}
+
+.big-section {
+  background: #040608;
+}
+
+.eyebrow {
+  margin: 0px 0px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.big-section h1 {
+  margin: 0px;
+  color: #fcb514;
+  font-size: 64px;
+  line-height: 70px;
+}
+
+.big-section > p:not(.eyebrow) {
+  max-width: 600px;
+  margin: 20px 0px 24px;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.button {
+  border-radius: 10px;
+  display: inline-block;
+  padding: 10px 16px;
+  background: #fcb514;
+  color: #040608;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  outline: 2px solid #fcb514;
+  background: #040608;
+  color: #fcb514;
+  outline-offset: 3px;
+}
+
+.section-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 64px 0px 28px;
+  color: #fcb514;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: #fcb514;
+}
+
+.content-section {
+  padding: 32px 48px;
+  background: #fcb514;
+  color: #040608;
+}
+
+#stuff {
+  background: #040608;
+  color: #fcb514;
+}
+
+.content-section h2 {
+  margin: 0px 0px 10px;
+  font-size: 32px;
+  line-height: 38px;
+}
+
+.content-section p {
+  margin: 0px;
+  font-size: 18px;
+  line-height: 28px;
+}
